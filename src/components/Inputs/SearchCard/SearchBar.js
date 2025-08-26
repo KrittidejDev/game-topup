@@ -13,6 +13,7 @@ function SearchBar({ value, onChange, onSearch }) {
                     padding: "8px",
                     border: "1px solid #ccc",
                     borderRadius: "4px",
+                    
                 }}
             />
             <button
@@ -27,7 +28,7 @@ function SearchBar({ value, onChange, onSearch }) {
                 }}
             >
                 ค้นหา
-            </button>
+            </button> 
         </div>
     );
 }
